@@ -1,0 +1,17 @@
+node_modules/
+.next/
+dist/
+build/
+out/
+coverage/
+.claude/
+.gradle/
+.vercel/
+android/
+ios/
+www/
+*.apk
+*.log
+.env
+.env.*
+.DS_Store
